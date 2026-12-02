@@ -15,8 +15,8 @@ cp .env.example .env      # edite DATABASE_URL e JWT_SECRET
 npm run migrate           # cria as tabelas
 npm run dev               # ou: npm start
 ```
-- API: `http://localhost:3000/api`
-- Documentação Swagger: `http://localhost:3000/api/docs`
+- API: `https://api-fitinity-community.onrender.com/api`
+- Documentação Swagger: `https://api-fitinity-community.onrender.com/api/docs`
 - Imagens enviadas ficam em `uploads/` e são servidas em `/uploads/...`
 
 ## Variáveis de ambiente
